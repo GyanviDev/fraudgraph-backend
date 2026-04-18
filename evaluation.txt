@@ -1,0 +1,27 @@
+
+=== FraudGraph Model Evaluation ===
+Precision : 1.000   (of flagged, how many are actually fraud?)
+Recall    : 1.000   (of all fraud, how many did we catch?)
+F1 Score  : 1.000
+ROC-AUC   : 1.000
+
+Confusion Matrix:
+              Predicted Normal  Predicted Fraud
+Actual Normal       65              0
+Actual Fraud        0              3
+
+5-Fold CV F1: 1.000 ± 0.000
+
+Feature Importances:
+  in_degree                    0.2378  ███████████
+  out_degree                   0.2091  ██████████
+  betweenness_centrality       0.2027  ██████████
+  unique_receivers             0.1464  ███████
+  community_fraud_ratio        0.0765  ███
+  amount_ratio                 0.0549  ██
+  out_amount_total             0.0316  █
+  pagerank                     0.0149  
+  avg_tx_gap_sec               0.0110  
+  in_amount_total              0.0083  
+  tx_count_1hr                 0.0056  
+  is_in_cycle                  0.0013  
